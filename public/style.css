@@ -1,0 +1,39 @@
+div{
+    text-align: center;
+    background-color: aqua;
+    color: cadetblue;
+    max-width: 400px;
+    margin-left: 125px;
+    margin-top: 50px;
+    border: 2px solid cadetblue;
+}
+#username{
+    border: 2px solid cadetblue;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+#email{
+    border: 2px solid cadetblue;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+#password{
+    border: 2px solid cadetblue;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+button{
+    background-color: aqua;
+    padding: 10px;
+    border: 2px solid cadetblue;
+    border-radius: 20px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+button:hover{
+    background-color: cadetblue;
+    color: white;
+}
